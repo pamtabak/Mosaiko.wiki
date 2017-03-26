@@ -1,6 +1,6 @@
-Welcome to the Mosaiko wiki!
+# Welcome to the Mosaiko wiki!
 
-###Important links: 
+### Important links: 
 - Merry Fragmas: https://unity3d.com/pt/learn/tutorials/topics/multiplayer-networking/merry-fragmas-30-multiplayer-fps-foundation
 - Unity live-training: https://unity3d.com/pt/learn/live-training
 
