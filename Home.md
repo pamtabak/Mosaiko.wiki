@@ -1,5 +1,7 @@
 # Welcome to the Mosaiko wiki!
 
+Developers: Eric Reis Figueiredo, Isadora Robinault, Pamela Tabak e Vinícius Campos
+
 ### Progress
 First Week: March 24th to March 31th
 * Ideas: think about the scene and make the player walk through it.
