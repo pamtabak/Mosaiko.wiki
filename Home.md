@@ -3,7 +3,7 @@
 ### Progress
 First Week: March 24th to March 31th
 * Ideas: think about the scene and make the player walk through it.
-* Developed:
+* Developed: Created a simple scenario, with a player on it. The player can walk through the scenario (keys WSAD), it can move the camera on all directions (using it`s mouse). The player has a gun and can shoot at anything (but nothing happens yet). Also, we have already implemented the network usage, ie, two players can already be on the same game! 
 
 Second Week: April 1st to April 7th
 * Ideas: think about the grid that will split the scenario (the floor, walls (?)); think about objects around the scenario and how they will appear, also trying to get into an agreement about the dimensions of the game and the grids. Focus on how the grids are gonna appear, in a way that it will be possible to know exactly the one that was hit and paint it (and only paint that one)
