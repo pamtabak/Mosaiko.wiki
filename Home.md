@@ -1,7 +1,7 @@
 # Welcome to the Mosaiko wiki!
 
 ### Progress
- - First week:
+First week:
 * Ideas: think about the scene and make the player walk through it.
 
 
