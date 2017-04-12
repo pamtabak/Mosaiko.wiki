@@ -20,6 +20,7 @@ Third Week: April 7th to April 14th
 * Developed: Created one cell grid and colored it, then added texture to it (in order to add a border to the grid cell). After that was working, divided the whole ground into grids and started to light them up!
 * To Do Next: Make the shooting and coloring mechanics work when having more than a player (ie, make it appears on both screens). Divide the objects into grids, in order to make it possible to color them.
 * Images:
+[[https://github.com/pamtabak/Mosaiko/blob/master/images/PaintedGround.PNG|alt=paintedgame-overview-01]]
 
 ### Important links: 
 - Merry Fragmas: https://unity3d.com/pt/learn/tutorials/topics/multiplayer-networking/merry-fragmas-30-multiplayer-fps-foundation
