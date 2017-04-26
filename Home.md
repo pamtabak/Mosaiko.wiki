@@ -22,6 +22,12 @@ Third Week: April 7th to April 14th
 * Images:
 [[https://github.com/pamtabak/Mosaiko/blob/master/images/PaintedGround.PNG|alt=paintedgame-overview-01]]
 
+Fourth Week: April 15th to April 23th
+* Developed: Made the painting mechanic in the network, so all players can see each other's movements and what grids that they've hit. We've also added a timer to the game.
+* To Do: Make each team paint in it's own color (right now, everyone is shooting red). Also, improve timer added and make game end when it finishes.
+
+Fifth Week: April 24th to April 30th
+
 ### Important links: 
 - Merry Fragmas: https://unity3d.com/pt/learn/tutorials/topics/multiplayer-networking/merry-fragmas-30-multiplayer-fps-foundation
 - Unity live-training: https://unity3d.com/pt/learn/live-training
