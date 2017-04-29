@@ -27,7 +27,7 @@ Fourth Week: April 15th to April 23th
 * To Do: Make each team paint in it's own color (right now, everyone is shooting red). Also, improve timer added and make game end when it finishes.
 
 Fifth Week: April 24th to April 30th
-* Developed: We started to create the player's design
+* Developed: We started to create the player's design.
 * Images:
 [[https://github.com/pamtabak/Mosaiko/blob/master/images/photo4909148401468286896.jpg]]
 
