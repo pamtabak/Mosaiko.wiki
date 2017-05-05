@@ -31,6 +31,10 @@ Fifth Week: April 24th to April 30th
 * Images:
 [[https://github.com/pamtabak/Mosaiko/blob/master/images/photo4909148401468286896.jpg]]
 
+Sixth Week: May 1st to May 6th
+* Developed: Added different colors to each team, started to animate the player.
+* To Do: Fix bugs associated with the multiple computers playing: only the server is able to see all user interactions. Other players are only able to see what they are painting and the score is not being updated.
+
 ### Important links: 
 - Merry Fragmas: https://unity3d.com/pt/learn/tutorials/topics/multiplayer-networking/merry-fragmas-30-multiplayer-fps-foundation
 - Unity live-training: https://unity3d.com/pt/learn/live-training
