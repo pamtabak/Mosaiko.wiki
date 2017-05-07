@@ -36,10 +36,10 @@ Sixth Week: May 1st to May 6th
 * To Do: Fix bugs associated with the multiple computers playing: only the server is able to see all user interactions. Other players are only able to see what they are painting and the score is not being updated.
 
 Seventh Week: May 7th to May 13th
-*Developed: Fixed network bug, so now all players can see the actions made by others, like shooting.
+* Developed: Fixed network bug, so now all players can see the actions made by others, like shooting.
 We also started to animated the 3d version of the player, that was done using Blender.
 
-*Images
+* Images
 [[https://github.com/pamtabak/Mosaiko/blob/master/images/playerAnimated.jpg]]
 
 ### Important links: 
