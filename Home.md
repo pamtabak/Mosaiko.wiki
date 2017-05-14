@@ -37,7 +37,7 @@ Sixth Week: May 1st to May 6th
 
 Seventh Week: May 7th to May 13th
 * Developed: Fixed network bug, so now all players can see the actions made by others, like shooting.
-We also started to animated the 3d version of the player, that was done using Blender.
+We also started to animate the 3d version of the player, that was done using Blender.
 
 * Images
 [[https://github.com/pamtabak/Mosaiko/blob/master/images/playerAnimated.jpg]]
