@@ -39,6 +39,12 @@ Seventh Week: May 7th to May 13th
 * Developed: Fixed network bug, so now all players can see the actions made by others, like shooting.
 We also started to animate the 3d version of the player, that was done using Blender.
 
+Eight Week: May 14 to May 20th
+* We tried to animate the player using Blender + Unity, but things didn't work as it should, so we are still studying about it. We also fixed a bug that was going on with the clock.
+
+Ninth Week: May 21 to May 27th
+* Developed: We created a "game over" scene, telling the player if he won, lost or if it was a tie. We also added the concept of ammo, so now the player can't shoot all he wants (we are still going to implement a way to reload).
+
 * Images
 [[https://github.com/pamtabak/Mosaiko/blob/master/images/playerAnimated.jpg]]
 
