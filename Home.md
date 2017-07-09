@@ -50,10 +50,15 @@ Ninth Week: May 21 to May 27th
 
 Final Month (May 28th to June 22sd)
 
-User can`t shoot all he wants, he has a limit now, associated with his ammo. Every 30 seconds, some ammo appears on the game, and the player who gets it first increases its ammo (if not already full).
+* User can`t shoot all he wants, he has a limit now, associated with his ammo. Every 30 seconds, some ammo appears on the game, and the player who gets it first increases its ammo (if not already full).
 
-New game scenario developed:
-[[https://github.com/pamtabak/Mosaiko/blob/master/images/new_scene.png]]
+* User's animation: it's working when player is walking (but not moonwalking).
+
+* We've added a lobby! The game only starts when all players are already waiting, so the game starts at the same time for everyone.
+
+* Song "Crazy Frog" was added to the game.
+
+* New game scenario developed: [[https://github.com/pamtabak/Mosaiko/blob/master/images/new_scene.png]]
 
 ### Important links: 
 - Merry Fragmas: https://unity3d.com/pt/learn/tutorials/topics/multiplayer-networking/merry-fragmas-30-multiplayer-fps-foundation
