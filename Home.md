@@ -55,8 +55,8 @@ Final Month (May 28th to June 22sd)
 * User's animation: it's working when player is walking (but not moonwalking).
 
 * We've added a lobby! The game only starts when all players are already waiting, so the game starts at the same time for everyone:
-https://github.com/pamtabak/Mosaiko/blob/master/images/lobby1.jpg
-https://github.com/pamtabak/Mosaiko/blob/master/images/lobby2.jpg
+[[https://github.com/pamtabak/Mosaiko/blob/master/images/lobby1.jpg]]
+[[https://github.com/pamtabak/Mosaiko/blob/master/images/lobby2.jpg]]
 
 * Song "Crazy Frog" was added to the game.
 
