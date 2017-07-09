@@ -58,7 +58,7 @@ Final Month (May 28th to June 22sd)
 
 * Song "Crazy Frog" was added to the game.
 
-* New game scenario developed: [[https://github.com/pamtabak/Mosaiko/blob/master/images/new_scene.png]]
+* We've implemented a new game scenario: [[https://github.com/pamtabak/Mosaiko/blob/master/images/new_scene.png]]
 
 ### Important links: 
 - Merry Fragmas: https://unity3d.com/pt/learn/tutorials/topics/multiplayer-networking/merry-fragmas-30-multiplayer-fps-foundation
