@@ -62,6 +62,9 @@ Final Month (May 28th to June 22sd)
 
 * We've implemented a new game scenario: [[https://github.com/pamtabak/Mosaiko/blob/master/images/new_scene.png]]
 
+### Game Trailer:
+https://youtu.be/y-cHMjIlwMI
+
 ### Important links: 
 - Merry Fragmas: https://unity3d.com/pt/learn/tutorials/topics/multiplayer-networking/merry-fragmas-30-multiplayer-fps-foundation
 - Unity live-training: https://unity3d.com/pt/learn/live-training
